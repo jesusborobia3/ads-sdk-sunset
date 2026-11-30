@@ -9,7 +9,7 @@ reported in data/status.json, so one broken page never empties the calendar.
 import json
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import ics
@@ -32,8 +32,27 @@ def fixture_name(key):
     return url.split("developers.google.com/")[1].replace("/deprecation", "").replace("/", "_") + ".txt"
 
 
-def collect(offline=False, previous=None):
+def _track(entries, previous, today):
+    """Stamp when each sunset date was first seen (feeds the RSS) and the old
+    date when it changes. Matched on key + label."""
+    old = {(o["key"], o["label"]): o for o in previous}
+    for e in entries:
+        o = old.get((e["key"], e["label"]))
+        if o and o.get("sunset") == e.get("sunset") and o.get("sunset_seen"):
+            e["sunset_seen"] = o["sunset_seen"]
+            if o.get("previous_sunset"):
+                e["previous_sunset"] = o["previous_sunset"]
+        else:
+            e["sunset_seen"] = today.isoformat()
+            e.pop("previous_sunset", None)
+            if o and o.get("sunset") and o.get("sunset") != e.get("sunset"):
+                e["previous_sunset"] = o["sunset"]
+    return entries
+
+
+def collect(offline=False, previous=None, today=None):
     previous = previous or []
+    today = today or date.today()
     entries, status = [], {}
     for key in GOOGLE_SDKS:
         try:
@@ -47,7 +66,8 @@ def collect(offline=False, previous=None):
             rows = [e for e in previous if e["key"] == key]
             status[key] = {"ok": False, "error": str(exc)[:200], "kept": len(rows)}
         entries += rows
-    entries += MANUAL
+    entries += [dict(m) for m in MANUAL]
+    _track(entries, previous, today)
     status["ironsource-ads"] = {"ok": True, "rows": 1, "manual": True}
     entries.sort(key=lambda e: (e["sunset"] or "9999", e["sdk"], e["label"]))
     return entries, status

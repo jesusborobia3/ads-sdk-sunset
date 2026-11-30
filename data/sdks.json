@@ -14,7 +14,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -31,7 +32,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -50,7 +52,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -70,7 +73,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -90,7 +94,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -109,7 +114,8 @@
   "sunset": "2023-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -128,7 +134,8 @@
   "sunset": "2024-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -148,7 +155,8 @@
   "sunset": "2024-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -168,7 +176,8 @@
   "sunset": "2024-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -187,7 +196,8 @@
   "sunset": "2024-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -204,7 +214,8 @@
   "sunset": "2025-06-17",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -221,7 +232,8 @@
   "sunset": "2025-06-17",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -238,7 +250,8 @@
   "sunset": "2025-06-17",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -255,7 +268,8 @@
   "sunset": "2025-06-17",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/cpp/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -274,7 +288,8 @@
   "sunset": "2025-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -294,7 +309,8 @@
   "sunset": "2025-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -314,7 +330,8 @@
   "sunset": "2025-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -333,7 +350,8 @@
   "sunset": "2025-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -352,7 +370,8 @@
   "sunset": "2026-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -372,7 +391,8 @@
   "sunset": "2026-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -392,7 +412,8 @@
   "sunset": "2026-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -411,7 +432,8 @@
   "sunset": "2026-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Unity",
@@ -435,7 +457,8 @@
   "sunset": "2026-12-31",
   "sunset_precision": "day",
   "source": "https://unity.com/products/ironsource-ads-sunset",
-  "note": "ironSource Exchange (iSX) shuts down and the iAds SDK stops delivering ads. Direct demand already ended on 2026-04-30. Unity suggests moving to the Unity Ads SDK. Announced 2026-11-16."
+  "note": "ironSource Exchange (iSX) shuts down and the iAds SDK stops delivering ads. Direct demand already ended on 2026-04-30. Unity suggests moving to the Unity Ads SDK. Announced 2026-11-16.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -454,7 +477,8 @@
   "sunset": "2027-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -474,7 +498,8 @@
   "sunset": "2027-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -493,7 +518,8 @@
   "sunset": "2027-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -512,7 +538,8 @@
   "sunset": "2027-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/next-gen/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -532,7 +559,8 @@
   "sunset": "2027-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -551,7 +579,8 @@
   "sunset": "2028-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/android/next-gen/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -570,7 +599,8 @@
   "sunset": "2028-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -590,7 +620,8 @@
   "sunset": "2028-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -609,7 +640,8 @@
   "sunset": "2028-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -629,7 +661,8 @@
   "sunset": "2028-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -649,7 +682,8 @@
   "sunset": "2028-06-30",
   "sunset_precision": "day",
   "source": "https://developers.google.com/admob/android/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -668,7 +702,8 @@
   "sunset": "2029-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/android/next-gen/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -687,7 +722,8 @@
   "sunset": "2029-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/flutter/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -707,7 +743,8 @@
   "sunset": "2029-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/ios/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  },
  {
   "vendor": "Google",
@@ -726,6 +763,7 @@
   "sunset": "2029-04-01",
   "sunset_precision": "quarter",
   "source": "https://developers.google.com/admob/unity/deprecation",
-  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead."
+  "note": "At sunset, ad requests may return no fill with a 'version is sunset' error. Tentative quarter: Google announces the exact day two months ahead.",
+  "sunset_seen": "2026-11-30"
  }
 ]

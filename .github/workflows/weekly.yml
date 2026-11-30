@@ -1,0 +1,61 @@
+name: Weekly update
+
+# Monday: read the 7 official deprecation pages, update data/ and calendar.ics,
+# commit, build the site and publish. A source that fails keeps last week's
+# dates (see data/status.json) and the run ends with a warning.
+on:
+  schedule:
+    - cron: "47 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Tests
+        run: python -m pytest -q
+      - name: Read official pages
+        run: python -m adsunset.build
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ calendar.ics
+          git diff --cached --quiet || git commit -m "Data: weekly update $(date -u +%Y-%m-%d)"
+          git push
+      - name: Build site
+        run: python -m adsunset.site .
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Flag failed sources
+        run: |
+          python - <<'PY'
+          import json, sys
+          s = json.load(open("data/status.json"))["sources"]
+          bad = [k for k, v in s.items() if not v["ok"]]
+          if bad:
+              print(f"::warning::Sources that kept last week's data: {', '.join(bad)}")
+              sys.exit(1)
+          PY

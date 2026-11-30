@@ -7,6 +7,9 @@ This repo collects those tables every week into one open calendar:
 - `calendar.ics`: subscribe from Google Calendar, Outlook or Apple Calendar. It has one event per deprecation date and one per sunset date.
 - `data/sdks.json`: every row with its version range, status, dates, date precision and source URL.
 - `data/status.json`: which sources were read correctly in the last run.
+- A web page with the next sunset per SDK, one `.ics` per SDK and an RSS feed that gets an item each time a sunset date appears or changes: https://jesusborobia3.github.io/ads-sdk-sunset/
+
+`weekly.yml` reads the pages every Monday and commits the changes; `pages.yml` rebuilds the site on every push.
 
 ## GitHub Action
 
@@ -65,6 +68,7 @@ Dates given as a quarter (`Q2 2029`) are stored as the first day of that quarter
 ```sh
 python3 -m adsunset.build            # fetch the live pages
 python3 -m adsunset.build --offline  # use the saved fixtures
+python3 -m adsunset.site .           # build site/ from data/
 python3 -m pytest -q
 ```
 
