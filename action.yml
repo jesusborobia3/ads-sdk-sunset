@@ -1,5 +1,5 @@
 name: Ads SDK sunset check
-description: Warn before the Google Mobile Ads (AdMob), Unity, Flutter or ironSource SDK in your app stops serving ads.
+description: Warn before the AdMob, IMA (video), Unity, Flutter or ironSource ads SDK in your app stops serving ads.
 author: ads-sdk-sunset
 branding:
   icon: alert-triangle

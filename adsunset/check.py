@@ -388,17 +388,25 @@ def assess(findings, rows, today, warn_days=180, fail_days=0):
                     if row.get("sunset_precision") == "quarter" else ""
                 if days is None:
                     f["state"], f["why"] = "ok", "no sunset date announced"
+                elif days < 0 and row.get("soft"):
+                    f["state"], f["why"] = "sunset", f"deprecated on {row['sunset']}: ad serving is no longer guaranteed{q}"
                 elif days < 0:
                     f["state"], f["why"] = "sunset", f"stopped serving ads on {row['sunset']}{q}"
+                elif days <= warn_days and row.get("soft"):
+                    f["state"], f["why"] = "soon", \
+                        f"deprecated {row['sunset']}, {_when(days)}; ad serving is not guaranteed after that"
                 elif days <= warn_days:
                     f["state"], f["why"] = "soon", f"sunset {row['sunset']}, {_when(days)}{q}"
                 elif row.get("deprecated") and row["deprecated"] <= today.isoformat():
                     f["state"], f["why"] = "deprecated", \
                         f"deprecated since {row['deprecated']}, sunset {row['sunset']}{q}"
+                elif row.get("soft"):
+                    f["state"], f["why"] = "ok", f"supported until {row['sunset']}"
                 else:
                     f["state"], f["why"] = "ok", f"supported, sunset {row['sunset']}{q}"
-        failing = fail_days >= 0 and (f["state"] == "sunset"
-                                      or (f["days"] is not None and f["days"] <= fail_days))
+        soft = f["entry"] is not None and f["entry"].get("soft")
+        failing = not soft and fail_days >= 0 and (f["state"] == "sunset"
+                                                   or (f["days"] is not None and f["days"] <= fail_days))
         if failing:
             f["level"] = "error"
         elif f["state"] in ("sunset", "soon"):

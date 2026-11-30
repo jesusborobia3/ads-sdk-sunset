@@ -1,0 +1,7 @@
+PODS:
+  - GoogleAds-IMA-iOS-SDK (3.28.4)
+
+DEPENDENCIES:
+  - GoogleAds-IMA-iOS-SDK (~> 3.28)
+
+COCOAPODS: 1.15.2

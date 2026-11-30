@@ -1,0 +1,9 @@
+plugins {
+    id 'com.android.application'
+}
+
+dependencies {
+    implementation 'com.google.ads.interactivemedia.v3:interactivemedia:3.36.0'
+    implementation "com.google.ads.interactivemedia.v3:interactivemedia:3.39.0"
+    implementation 'androidx.media3:media3-exoplayer-ima:1.5.0'
+}

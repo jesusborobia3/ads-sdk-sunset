@@ -88,7 +88,7 @@ def test_missing_table_raises():
 def test_collect_offline_and_fallback():
     entries, status = collect(offline=True)
     assert all(s["ok"] for s in status.values())
-    assert len(entries) == 7 + 3 + 7 + 7 + 7 + 6 + 1
+    assert len(entries) == 7 + 3 + 7 + 7 + 7 + 6 + 67 + 55 + 1
     assert any(e["key"] == "ironsource-ads" and e["sunset"] == "2026-12-31" for e in entries)
     sunsets = [e["sunset"] or "9999" for e in entries]
     assert sunsets == sorted(sunsets)
@@ -106,3 +106,52 @@ def test_collect_keeps_previous_on_failure(monkeypatch, tmp_path):
 def test_every_sdk_has_a_fixture():
     for key in GOOGLE_SDKS:
         assert (FIX / fixture_name(key)).exists()
+
+
+# --- IMA (video ads) -------------------------------------------------------
+
+from adsunset.sources import IMA_SDKS, ima_table  # noqa: E402
+
+
+def ima(key):
+    return {r["label"]: r for r in ima_table(key, (FIX / fixture_name(key)).read_text())}
+
+
+def test_ima_android_rows():
+    r = ima("ima-android")
+    assert len(r) >= 60
+    assert r["3.40.0 and later"]["sunset"] is None and r["3.40.0 and later"]["max"] == "x"
+    assert r["3.39.0"]["sunset"] == "2027-08-20"
+    assert r["3.37.0"]["sunset"] == "2026-10-07"  # "October 07, 2026"
+    assert all(x["soft"] and x["deprecated"] is None for x in r.values())
+
+
+def test_ima_ios_ordinal_dates_and_patch_ranges():
+    r = ima("ima-ios")
+    assert r["3.33.0"]["sunset"] == "2027-10-19"  # "October 19th, 2027"
+    assert r["3.27.4"]["sunset"] == "2026-10-22"  # "October 22nd, 2026"
+    # lone release of a minor covers its whole minor
+    assert (r["3.28.10"]["min"], r["3.28.10"]["max"]) == ("3.28.0", "3.28.x")
+    # two releases of one minor: lower one exact, higher one open-ended
+    assert (r["3.30.0"]["min"], r["3.30.0"]["max"]) == ("3.30.0", "3.30.0")
+    assert (r["3.30.1"]["min"], r["3.30.1"]["max"]) == ("3.30.1", "3.30.x")
+
+
+@pytest.mark.parametrize("key,mirror", [
+    ("ima-android", "ad-manager_dynamic-ad-insertion_sdk_android.txt"),
+    ("ima-ios", "ad-manager_dynamic-ad-insertion_sdk_ios.txt"),
+])
+def test_ima_dai_page_matches_client_side(key, mirror):
+    dai = {r["label"]: r["sunset"] for r in ima_table(key, (FIX / mirror).read_text())}
+    assert dai == {k: v["sunset"] for k, v in ima(key).items()}
+
+
+def test_ima_missing_table_raises():
+    with pytest.raises(ValueError):
+        ima_table("ima-android", "This SDK does not have a deprecation schedule")
+
+
+def test_collect_offline_includes_ima():
+    entries, status = collect(offline=True, today=date(2026, 11, 30))
+    assert status["ima-android"]["ok"] and status["ima-ios"]["ok"]
+    assert {e["key"] for e in entries} >= set(IMA_SDKS)

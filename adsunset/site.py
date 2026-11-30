@@ -22,7 +22,7 @@ BASE = "https://jesusborobia3.github.io/ads-sdk-sunset/"
 REPO = "https://github.com/jesusborobia3/ads-sdk-sunset"
 
 
-ORDER = ["ironsource-ads", "android", "android-next-gen", "ios", "unity", "flutter", "cpp"]
+ORDER = ["ironsource-ads", "android", "android-next-gen", "ios", "unity", "flutter", "cpp", "ima-android", "ima-ios"]
 
 
 def sdks(entries):
@@ -84,7 +84,8 @@ def _cards(entries, today):
     for key, name in sdks(entries):
         n = next_sunset(entries, key, today)
         if n:
-            body = (f'<code>{escape(n["label"])}</code> stops on <strong>{escape(when(n, "sunset"))}</strong>'
+            verb = "loses guaranteed ad serving on" if n.get("soft") else "stops on"
+            body = (f'<code>{escape(n["label"])}</code> {verb} <strong>{escape(when(n, "sunset"))}</strong>'
                     f' <span class="muted">({_left(n, today)})</span>')
         elif any(e["key"] == key and e.get("sunset") for e in entries):
             body = "Every listed version is past its sunset date."
@@ -185,6 +186,8 @@ Outlook: Add calendar → Subscribe from web. Apple Calendar: File → New Calen
 <li>A GitHub Actions job reads each official deprecation page every Monday and parses its table. The parsers are tested on saved copies.</li>
 <li>If a page fails to load or changes layout, its rows keep last week's dates and the note above says so.</li>
 <li>The Unity and Flutter plugins count as sunset when their native SDK is, which is how Google words it.</li>
+<li>The IMA SDK (video ads) lists one deprecation date per release. After it, Google no longer guarantees ad serving,
+so it goes in the Sunset column; the check action warns on it but does not fail. The DAI pages carry the same table.</li>
 <li>ironSource Ads is kept by hand from Unity's announcement, including the mediation adapters of AdMob and AppLovin MAX.</li>
 <li>The official page always wins. Every row links to it.</li>
 </ul>

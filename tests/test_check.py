@@ -186,3 +186,23 @@ def test_main_exit_code_and_outputs(tmp_path, monkeypatch, capsys):
 def test_empty_repo(tmp_path, capsys):
     assert check.main([str(tmp_path), "--today", "2026-11-30"]) == 0
     assert "No mobile ads SDK found." in capsys.readouterr().out
+
+
+def test_ima_past_deprecation_warns_but_never_fails(rows):
+    gradle = (SAMPLES / "video-android" / "app" / "build.gradle").read_text()
+    fs = check.parse_gradle("video-android/app/build.gradle", gradle, {})
+    out = check.assess(fs, rows, TODAY, fail_days=0)
+    old = [f for f in out if f["version"] == "3.36.0"][0]
+    assert old["state"] == "sunset" and old["level"] == "warning"
+    assert "no longer guaranteed" in old["why"]
+    new = [f for f in out if f["version"] == "3.39.0"][0]
+    assert new["level"] == "ok"
+
+
+def test_ima_ios_pod_soon(findings):
+    f = [f for f in findings if f["package"] == "pod:GoogleAds-IMA-iOS-SDK" and f["file"].endswith("Podfile.lock")][0]
+    assert f["version"] == "3.28.4" and f["state"] == "soon" and f["level"] == "warning"
+
+
+def test_ima_unrelated_media3_ignored(findings):
+    assert not [f for f in findings if "media3" in f["package"]]

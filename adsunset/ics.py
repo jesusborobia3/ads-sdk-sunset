@@ -33,6 +33,8 @@ def _event(e, kind, stamp):
     prec = e[f"{kind}_precision"]
     tentative = prec == "quarter"
     what = "sunset (ads at risk of no fill)" if kind == "sunset" else "deprecated"
+    if kind == "sunset" and e.get("soft"):
+        what = "deprecated (ad serving no longer guaranteed)"
     summary = f"{e['sdk']} {e['label']} {what}" + (" - some day this quarter" if tentative else "")
     desc = (f"{e['sdk']} {e['label']}: {kind} on {e[kind]}"
             + (" or later in that quarter" if tentative else "") + ". "

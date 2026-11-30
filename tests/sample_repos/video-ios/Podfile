@@ -1,0 +1,4 @@
+platform :ios, '14.0'
+target 'Player' do
+  pod 'GoogleAds-IMA-iOS-SDK', '~> 3.28'
+end

@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import ics
-from .sources import GOOGLE_SDKS, MANUAL, google_table
+from .sources import GOOGLE_SDKS, IMA_SDKS, MANUAL, google_table, ima_table
 from .text import flatten
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,7 +28,7 @@ def fetch(url):
 
 
 def fixture_name(key):
-    url = GOOGLE_SDKS[key]["url"]
+    url = (GOOGLE_SDKS.get(key) or IMA_SDKS[key])["url"]
     return url.split("developers.google.com/")[1].replace("/deprecation", "").replace("/", "_") + ".txt"
 
 
@@ -54,13 +54,15 @@ def collect(offline=False, previous=None, today=None):
     previous = previous or []
     today = today or date.today()
     entries, status = [], {}
-    for key in GOOGLE_SDKS:
+    tables = [(k, GOOGLE_SDKS[k], google_table) for k in GOOGLE_SDKS]
+    tables += [(k, IMA_SDKS[k], ima_table) for k in IMA_SDKS]
+    for key, meta, parse in tables:
         try:
             if offline:
                 text = (FIXTURES / fixture_name(key)).read_text()
             else:
-                text = flatten(fetch(GOOGLE_SDKS[key]["url"]))
-            rows = google_table(key, text)
+                text = flatten(fetch(meta["url"]))
+            rows = parse(key, text)
             status[key] = {"ok": True, "rows": len(rows)}
         except Exception as exc:  # keep last good data
             rows = [e for e in previous if e["key"] == key]

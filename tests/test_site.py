@@ -83,7 +83,7 @@ def test_rss_valid_and_tracks_changes():
 def test_cards_order_and_all_past(tmp_path):
     entries = _repo(tmp_path)
     keys = [k for k, _ in site.sdks(entries)]
-    assert keys[0] == "ironsource-ads" and keys[-1] == "cpp"
+    assert keys[0] == "ironsource-ads" and keys[-1] == "ima-ios" and keys.index("cpp") == 6
     html = site.render_index(entries, {"sources": {}}, TODAY)
     cpp = html.split('class="card" data-sdk="cpp"')[1].split("</div>")[0]
     assert "past its sunset" in cpp
