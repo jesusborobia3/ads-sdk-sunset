@@ -1,6 +1,6 @@
 name: Weekly update
 
-# Monday: read the 7 official deprecation pages, update data/ and calendar.ics,
+# Monday: read the official deprecation pages, update data/ and calendar.ics,
 # commit, build the site and publish. A source that fails keeps last week's
 # dates (see data/status.json) and the run ends with a warning.
 on:
