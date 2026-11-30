@@ -136,7 +136,14 @@ MANUAL = [
         "vendor": "Unity",
         "sdk": "ironSource Ads SDK (iAds)",
         "key": "ironsource-ads",
-        "packages": [],
+        # The page says the ironSource adapter inside another mediation stack
+        # stops too. These are the adapter packages of AdMob and AppLovin MAX.
+        "packages": ["maven:com.google.ads.mediation:ironsource",
+                     "pod:GoogleMobileAdsMediationIronSource",
+                     "pub:gma_mediation_ironsource",
+                     "upm:com.google.ads.mobile.mediation.ironsource",
+                     "maven:com.applovin.mediation:ironsource-adapter",
+                     "pod:AppLovinMediationIronSourceAdapter"],
         "label": "all versions",
         "min": "0",
         "max": "x",

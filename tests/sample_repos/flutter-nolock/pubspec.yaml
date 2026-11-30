@@ -1,0 +1,4 @@
+name: app
+dependencies:
+  google_mobile_ads: ^6.0.0
+  gma_mediation_ironsource: ^1.2.0

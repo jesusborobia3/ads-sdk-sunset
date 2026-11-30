@@ -8,7 +8,41 @@ This repo collects those tables every week into one open calendar:
 - `data/sdks.json`: every row with its version range, status, dates, date precision and source URL.
 - `data/status.json`: which sources were read correctly in the last run.
 
-Coming next: a GitHub Action that reads `build.gradle`, `libs.versions.toml`, `Podfile.lock`, `pubspec.lock` and Unity's `Packages/manifest.json` and flags any ads SDK that is sunset or close to it.
+## GitHub Action
+
+`ads-sunset-check` reads the files where your app pins its ads SDK and leaves an annotation on the exact line of any version that is sunset or close to it:
+
+| Platform | Files |
+|---|---|
+| Android | `build.gradle`, `build.gradle.kts` (with `$variables` from `ext` or `gradle.properties`), `gradle/libs.versions.toml` |
+| iOS | `Podfile.lock` (or `Podfile` when there is no lock), `Package.resolved` |
+| Flutter | `pubspec.lock` (or `pubspec.yaml` when there is no lock) |
+| Unity | `Packages/manifest.json` and the `*Dependencies.xml` files of the External Dependency Manager, which pin the native Android and iOS SDKs |
+
+It knows the Google Mobile Ads SDK for Android (classic and Next-Gen), iOS (CocoaPods and SwiftPM), the Unity and Flutter plugins, and the ironSource mediation adapters of AdMob and AppLovin MAX, which stop serving ads with ironSource Ads on 2026-12-31.
+
+```yaml
+on:
+  schedule: [{cron: "0 6 * * 1"}]
+  pull_request:
+jobs:
+  ads-sunset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jesusborobia3/ads-sdk-sunset@main
+        with:
+          warn-days: "180"   # warning when the sunset is this close
+          fail-days: "0"     # fail once a version is sunset; -1 never fails
+```
+
+Outputs: `found`, `errors` and `warnings`. It also writes a table to the job summary. Locally:
+
+```sh
+python3 adsunset/check.py path/to/app --warn-days 180 --fail-days -1
+```
+
+A version that is not pinned (`+`, no version in the `Podfile`) is reported as a notice, because it cannot be checked.
 
 ## Sources
 
@@ -33,6 +67,8 @@ python3 -m adsunset.build            # fetch the live pages
 python3 -m adsunset.build --offline  # use the saved fixtures
 python3 -m pytest -q
 ```
+
+`tests/sample_repos/` has small Android, iOS, Flutter and Unity projects. The tests and `action-test.yml` run the check against them.
 
 No dependencies beyond the Python 3.10+ standard library (pytest for tests). If a page fails to parse, its previous rows are kept and the failure shows up in `data/status.json`.
 

@@ -1,0 +1,55 @@
+name: Ads SDK sunset check
+description: Warn before the Google Mobile Ads (AdMob), Unity, Flutter or ironSource SDK in your app stops serving ads.
+author: ads-sdk-sunset
+branding:
+  icon: alert-triangle
+  color: orange
+inputs:
+  path:
+    description: Folder to scan.
+    default: "."
+  warn-days:
+    description: Warn when an SDK reaches its sunset within this many days.
+    default: "180"
+  fail-days:
+    description: Fail when an SDK is sunset or reaches it within this many days. -1 never fails.
+    default: "0"
+  exclude:
+    description: Comma-separated paths to skip (build, Pods, Library, .gradle and node_modules are always skipped).
+    default: ""
+  data-url:
+    description: Optional URL of an sdks.json to use instead of the copy bundled with this action.
+    default: ""
+outputs:
+  found:
+    description: Number of ads SDK pins found.
+    value: ${{ steps.check.outputs.found }}
+  errors:
+    description: SDKs that are sunset or within fail-days.
+    value: ${{ steps.check.outputs.errors }}
+  warnings:
+    description: SDKs within warn-days (or sunset, when fail-days is -1).
+    value: ${{ steps.check.outputs.warnings }}
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        ADS_PATH: ${{ inputs.path }}
+        ADS_WARN: ${{ inputs.warn-days }}
+        ADS_FAIL: ${{ inputs.fail-days }}
+        ADS_EXCLUDE: ${{ inputs.exclude }}
+        ADS_DATA_URL: ${{ inputs.data-url }}
+      run: |
+        data="$GITHUB_ACTION_PATH/data/sdks.json"
+        if [ -n "$ADS_DATA_URL" ]; then
+          if curl -fsSL "$ADS_DATA_URL" -o "$RUNNER_TEMP/ads-sdks.json"; then
+            data="$RUNNER_TEMP/ads-sdks.json"
+          else
+            echo "::warning::Could not download $ADS_DATA_URL, using the bundled data"
+          fi
+        fi
+        # Run the file by path so nothing in the scanned repo can shadow it.
+        python3 -I "$GITHUB_ACTION_PATH/adsunset/check.py" "$ADS_PATH" \
+          --data "$data" --warn-days "$ADS_WARN" --fail-days "$ADS_FAIL" --exclude "$ADS_EXCLUDE"

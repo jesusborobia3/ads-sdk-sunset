@@ -417,7 +417,14 @@
   "vendor": "Unity",
   "sdk": "ironSource Ads SDK (iAds)",
   "key": "ironsource-ads",
-  "packages": [],
+  "packages": [
+   "maven:com.google.ads.mediation:ironsource",
+   "pod:GoogleMobileAdsMediationIronSource",
+   "pub:gma_mediation_ironsource",
+   "upm:com.google.ads.mobile.mediation.ironsource",
+   "maven:com.applovin.mediation:ironsource-adapter",
+   "pod:AppLovinMediationIronSourceAdapter"
+  ],
   "label": "all versions",
   "min": "0",
   "max": "x",

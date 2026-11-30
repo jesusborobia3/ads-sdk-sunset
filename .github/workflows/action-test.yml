@@ -1,0 +1,25 @@
+name: Test the ads-sunset-check action
+
+# Runs the action from this repo on the sample projects used by the tests.
+on:
+  push:
+    paths: ["action.yml", "adsunset/check.py", "adsunset/version.py", "tests/sample_repos/**", ".github/workflows/action-test.yml"]
+  pull_request:
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - id: scan
+        uses: ./
+        with:
+          path: tests/sample_repos
+          fail-days: "-1"
+      - name: Expect findings
+        env:
+          FOUND: ${{ steps.scan.outputs.found }}
+        run: |
+          echo "found=$FOUND"
+          test "$FOUND" -ge 15
