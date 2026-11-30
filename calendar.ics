@@ -1,0 +1,1092 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ads-sdk-sunset//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mobile ads SDK sunsets
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:cpp-v10.0.0---10.3.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:Google Mobile Ads C++ SDK v10.0.0 - 10.3.0 deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v10.0.0 - 10.3.0: deprecated on 2022-
+ 10-13. At sunset\, ad requests may return no fill with a 'version is sunse
+ t' error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v10.0.0---10.3.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads C++ SDK v10.0.0 - 10.3.0 sunset (ads at risk of n
+ o fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v10.0.0 - 10.3.0: sunset on 2023-06-3
+ 0. At sunset\, ad requests may return no fill with a 'version is sunset' e
+ rror. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v9.1.0-and-below-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20220628
+DTEND;VALUE=DATE:20220629
+SUMMARY:Google Mobile Ads C++ SDK v9.1.0 and below deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v9.1.0 and below: deprecated on 2022-
+ 06-28. At sunset\, ad requests may return no fill with a 'version is sunse
+ t' error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v9.1.0-and-below-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads C++ SDK v9.1.0 and below sunset (ads at risk of n
+ o fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v9.1.0 and below: sunset on 2023-06-3
+ 0. At sunset\, ad requests may return no fill with a 'version is sunset' e
+ rror. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v0.0.1---v0.12.2+1-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20220930
+DTEND;VALUE=DATE:20221001
+SUMMARY:Google Mobile Ads Flutter Plugin v0.0.1 - v0.12.2+1 deprecated
+DESCRIPTION:Google Mobile Ads Flutter Plugin v0.0.1 - v0.12.2+1: deprecated
+  on 2022-09-30. At sunset\, ad requests may return no fill with a 'version
+  is sunset' error. Source: https://developers.google.com/admob/flutter/dep
+ recation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v0.0.1---v0.12.2+1-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads Flutter Plugin v0.0.1 - v0.12.2+1 sunset (ads at 
+ risk of no fill)
+DESCRIPTION:Google Mobile Ads Flutter Plugin v0.0.1 - v0.12.2+1: sunset on 
+ 2023-06-30. At sunset\, ad requests may return no fill with a 'version is 
+ sunset' error. Source: https://developers.google.com/admob/flutter/depreca
+ tion
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v7.x.x---v19.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20220930
+DTEND;VALUE=DATE:20221001
+SUMMARY:Google Mobile Ads SDK (Android) v7.x.x - v19.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v7.x.x - v19.x.x: deprecated on
+  2022-09-30. At sunset\, ad requests may return no fill with a 'version is
+  sunset' error. Source: https://developers.google.com/admob/android/deprec
+ ation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v7.x.x---v19.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads SDK (Android) v7.x.x - v19.x.x sunset (ads at ris
+ k of no fill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v7.x.x - v19.x.x: sunset on 202
+ 3-06-30. At sunset\, ad requests may return no fill with a 'version is sun
+ set' error. Source: https://developers.google.com/admob/android/deprecatio
+ n
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v7.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20220930
+DTEND;VALUE=DATE:20221001
+SUMMARY:Google Mobile Ads SDK (iOS) v7.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (iOS) v7.x.x: deprecated on 2022-09-30. A
+ t sunset\, ad requests may return no fill with a 'version is sunset' error
+ . Source: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v7.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads SDK (iOS) v7.x.x sunset (ads at risk of no fill)
+DESCRIPTION:Google Mobile Ads SDK (iOS) v7.x.x: sunset on 2023-06-30. At su
+ nset\, ad requests may return no fill with a 'version is sunset' error. So
+ urce: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v3.0.0---5.4.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20220930
+DTEND;VALUE=DATE:20221001
+SUMMARY:Google Mobile Ads Unity Plugin v3.0.0 - 5.4.0 deprecated
+DESCRIPTION:Google Mobile Ads Unity Plugin v3.0.0 - 5.4.0: deprecated on 20
+ 22-09-30. At sunset\, ad requests may return no fill with a 'version is su
+ nset' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v3.0.0---5.4.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:Google Mobile Ads Unity Plugin v3.0.0 - 5.4.0 sunset (ads at risk o
+ f no fill)
+DESCRIPTION:Google Mobile Ads Unity Plugin v3.0.0 - 5.4.0: sunset on 2023-0
+ 6-30. At sunset\, ad requests may return no fill with a 'version is sunset
+ ' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v0.13.0---1.3.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230329
+DTEND;VALUE=DATE:20230330
+SUMMARY:Google Mobile Ads Flutter Plugin v0.13.0 - 1.3.0 deprecated
+DESCRIPTION:Google Mobile Ads Flutter Plugin v0.13.0 - 1.3.0: deprecated on
+  2023-03-29. At sunset\, ad requests may return no fill with a 'version is
+  sunset' error. Source: https://developers.google.com/admob/flutter/deprec
+ ation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v0.13.0---1.3.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:Google Mobile Ads Flutter Plugin v0.13.0 - 1.3.0 sunset (ads at ris
+ k of no fill)
+DESCRIPTION:Google Mobile Ads Flutter Plugin v0.13.0 - 1.3.0: sunset on 202
+ 4-06-30. At sunset\, ad requests may return no fill with a 'version is sun
+ set' error. Source: https://developers.google.com/admob/flutter/deprecatio
+ n
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v20.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230329
+DTEND;VALUE=DATE:20230330
+SUMMARY:Google Mobile Ads SDK (Android) v20.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v20.x.x: deprecated on 2023-03-
+ 29. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v20.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:Google Mobile Ads SDK (Android) v20.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v20.x.x: sunset on 2024-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v8.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230126
+DTEND;VALUE=DATE:20230127
+SUMMARY:Google Mobile Ads SDK (iOS) v8.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (iOS) v8.x.x: deprecated on 2023-01-26. A
+ t sunset\, ad requests may return no fill with a 'version is sunset' error
+ . Source: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v8.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:Google Mobile Ads SDK (iOS) v8.x.x sunset (ads at risk of no fill)
+DESCRIPTION:Google Mobile Ads SDK (iOS) v8.x.x: sunset on 2024-06-30. At su
+ nset\, ad requests may return no fill with a 'version is sunset' error. So
+ urce: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v6.0.0---7.0.1-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20230329
+DTEND;VALUE=DATE:20230330
+SUMMARY:Google Mobile Ads Unity Plugin v6.0.0 - 7.0.1 deprecated
+DESCRIPTION:Google Mobile Ads Unity Plugin v6.0.0 - 7.0.1: deprecated on 20
+ 23-03-29. At sunset\, ad requests may return no fill with a 'version is su
+ nset' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v6.0.0---7.0.1-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:Google Mobile Ads Unity Plugin v6.0.0 - 7.0.1 sunset (ads at risk o
+ f no fill)
+DESCRIPTION:Google Mobile Ads Unity Plugin v6.0.0 - 7.0.1: sunset on 2024-0
+ 6-30. At sunset\, ad requests may return no fill with a 'version is sunset
+ ' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v10.4.0---10.7.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:Google Mobile Ads C++ SDK v10.4.0 - 10.7.0 deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v10.4.0 - 10.7.0: deprecated on 2024-
+ 02-06. At sunset\, ad requests may return no fill with a 'version is sunse
+ t' error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v10.4.0---10.7.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:Google Mobile Ads C++ SDK v10.4.0 - 10.7.0 sunset (ads at risk of n
+ o fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v10.4.0 - 10.7.0: sunset on 2025-06-1
+ 7. At sunset\, ad requests may return no fill with a 'version is sunset' e
+ rror. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v11.0.0---11.10.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+SUMMARY:Google Mobile Ads C++ SDK v11.0.0 - 11.10.0 deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v11.0.0 - 11.10.0: deprecated on 2024
+ -06-17. At sunset\, ad requests may return no fill with a 'version is suns
+ et' error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v11.0.0---11.10.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:Google Mobile Ads C++ SDK v11.0.0 - 11.10.0 sunset (ads at risk of 
+ no fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v11.0.0 - 11.10.0: sunset on 2025-06-
+ 17. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v12.0.0---12.1.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+SUMMARY:Google Mobile Ads C++ SDK v12.0.0 - 12.1.0 deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v12.0.0 - 12.1.0: deprecated on 2024-
+ 06-17. At sunset\, ad requests may return no fill with a 'version is sunse
+ t' error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v12.0.0---12.1.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:Google Mobile Ads C++ SDK v12.0.0 - 12.1.0 sunset (ads at risk of n
+ o fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v12.0.0 - 12.1.0: sunset on 2025-06-1
+ 7. At sunset\, ad requests may return no fill with a 'version is sunset' e
+ rror. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v9.2.0---9.6.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:Google Mobile Ads C++ SDK v9.2.0 - 9.6.0 deprecated
+DESCRIPTION:Google Mobile Ads C++ SDK v9.2.0 - 9.6.0: deprecated on 2024-02
+ -06. At sunset\, ad requests may return no fill with a 'version is sunset'
+  error. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpp-v9.2.0---9.6.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:Google Mobile Ads C++ SDK v9.2.0 - 9.6.0 sunset (ads at risk of no 
+ fill)
+DESCRIPTION:Google Mobile Ads C++ SDK v9.2.0 - 9.6.0: sunset on 2025-06-17.
+  At sunset\, ad requests may return no fill with a 'version is sunset' err
+ or. Source: https://developers.google.com/admob/cpp/deprecation
+URL:https://developers.google.com/admob/cpp/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v2.0.0---2.4.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:Google Mobile Ads Flutter Plugin v2.0.0 - 2.4.0 deprecated
+DESCRIPTION:Google Mobile Ads Flutter Plugin v2.0.0 - 2.4.0: deprecated on 
+ 2024-02-06. At sunset\, ad requests may return no fill with a 'version is 
+ sunset' error. Source: https://developers.google.com/admob/flutter/depreca
+ tion
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v2.0.0---2.4.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:Google Mobile Ads Flutter Plugin v2.0.0 - 2.4.0 sunset (ads at risk
+  of no fill)
+DESCRIPTION:Google Mobile Ads Flutter Plugin v2.0.0 - 2.4.0: sunset on 2025
+ -06-30. At sunset\, ad requests may return no fill with a 'version is suns
+ et' error. Source: https://developers.google.com/admob/flutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v21.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+SUMMARY:Google Mobile Ads SDK (Android) v21.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v21.x.x: deprecated on 2024-03-
+ 07. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v21.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:Google Mobile Ads SDK (Android) v21.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v21.x.x: sunset on 2025-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v9.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:Google Mobile Ads SDK (iOS) v9.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (iOS) v9.x.x: deprecated on 2024-02-06. A
+ t sunset\, ad requests may return no fill with a 'version is sunset' error
+ . Source: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v9.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:Google Mobile Ads SDK (iOS) v9.x.x sunset (ads at risk of no fill)
+DESCRIPTION:Google Mobile Ads SDK (iOS) v9.x.x: sunset on 2025-06-30. At su
+ nset\, ad requests may return no fill with a 'version is sunset' error. So
+ urce: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v7.0.2---7.4.1-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:Google Mobile Ads Unity Plugin v7.0.2 - 7.4.1 deprecated
+DESCRIPTION:Google Mobile Ads Unity Plugin v7.0.2 - 7.4.1: deprecated on 20
+ 24-02-06. At sunset\, ad requests may return no fill with a 'version is su
+ nset' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v7.0.2---7.4.1-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:Google Mobile Ads Unity Plugin v7.0.2 - 7.4.1 sunset (ads at risk o
+ f no fill)
+DESCRIPTION:Google Mobile Ads Unity Plugin v7.0.2 - 7.4.1: sunset on 2025-0
+ 6-30. At sunset\, ad requests may return no fill with a 'version is sunset
+ ' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v3.0.0---4.0.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250224
+DTEND;VALUE=DATE:20250225
+SUMMARY:Google Mobile Ads Flutter Plugin v3.0.0 - 4.0.0 deprecated
+DESCRIPTION:Google Mobile Ads Flutter Plugin v3.0.0 - 4.0.0: deprecated on 
+ 2025-02-24. At sunset\, ad requests may return no fill with a 'version is 
+ sunset' error. Source: https://developers.google.com/admob/flutter/depreca
+ tion
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-v3.0.0---4.0.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Google Mobile Ads Flutter Plugin v3.0.0 - 4.0.0 sunset (ads at risk
+  of no fill)
+DESCRIPTION:Google Mobile Ads Flutter Plugin v3.0.0 - 4.0.0: sunset on 2026
+ -06-30. At sunset\, ad requests may return no fill with a 'version is suns
+ et' error. Source: https://developers.google.com/admob/flutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v22.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250224
+DTEND;VALUE=DATE:20250225
+SUMMARY:Google Mobile Ads SDK (Android) v22.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v22.x.x: deprecated on 2025-02-
+ 24. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v22.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Google Mobile Ads SDK (Android) v22.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v22.x.x: sunset on 2026-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v10.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250203
+DTEND;VALUE=DATE:20250204
+SUMMARY:Google Mobile Ads SDK (iOS) v10.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (iOS) v10.x.x: deprecated on 2025-02-03. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v10.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Google Mobile Ads SDK (iOS) v10.x.x sunset (ads at risk of no fill)
+DESCRIPTION:Google Mobile Ads SDK (iOS) v10.x.x: sunset on 2026-06-30. At s
+ unset\, ad requests may return no fill with a 'version is sunset' error. S
+ ource: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v8.0.0---8.7.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20250224
+DTEND;VALUE=DATE:20250225
+SUMMARY:Google Mobile Ads Unity Plugin v8.0.0 - 8.7.0 deprecated
+DESCRIPTION:Google Mobile Ads Unity Plugin v8.0.0 - 8.7.0: deprecated on 20
+ 25-02-24. At sunset\, ad requests may return no fill with a 'version is su
+ nset' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v8.0.0---8.7.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Google Mobile Ads Unity Plugin v8.0.0 - 8.7.0 sunset (ads at risk o
+ f no fill)
+DESCRIPTION:Google Mobile Ads Unity Plugin v8.0.0 - 8.7.0: sunset on 2026-0
+ 6-30. At sunset\, ad requests may return no fill with a 'version is sunset
+ ' error. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironsource-ads-all-versions-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:ironSource Ads SDK (iAds) all versions deprecated
+DESCRIPTION:ironSource Ads SDK (iAds) all versions: deprecated on 2026-04-3
+ 0. ironSource Exchange (iSX) shuts down and the iAds SDK stops delivering 
+ ads. Direct demand already ended on 2026-04-30. Unity suggests moving to t
+ he Unity Ads SDK. Announced 2026-11-16. Source: https://unity.com/products
+ /ironsource-ads-sunset
+URL:https://unity.com/products/ironsource-ads-sunset
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironsource-ads-all-versions-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ironSource Ads SDK (iAds) all versions sunset (ads at risk of no fi
+ ll)
+DESCRIPTION:ironSource Ads SDK (iAds) all versions: sunset on 2026-12-31. i
+ ronSource Exchange (iSX) shuts down and the iAds SDK stops delivering ads.
+  Direct demand already ended on 2026-04-30. Unity suggests moving to the U
+ nity Ads SDK. Announced 2026-11-16. Source: https://unity.com/products/iro
+ nsource-ads-sunset
+URL:https://unity.com/products/ironsource-ads-sunset
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-5.0.0---5.3.1-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Google Mobile Ads Flutter Plugin 5.0.0 - 5.3.1 deprecated
+DESCRIPTION:Google Mobile Ads Flutter Plugin 5.0.0 - 5.3.1: deprecated on 2
+ 026-02-17. At sunset\, ad requests may return no fill with a 'version is s
+ unset' error. Tentative quarter: Google announces the exact day two months
+  ahead. Source: https://developers.google.com/admob/flutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-5.0.0---5.3.1-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Google Mobile Ads Flutter Plugin 5.0.0 - 5.3.1 sunset (ads at risk 
+ of no fill) - some day this quarter
+DESCRIPTION:Google Mobile Ads Flutter Plugin 5.0.0 - 5.3.1: sunset on 2027-
+ 04-01 or later in that quarter. At sunset\, ad requests may return no fill
+  with a 'version is sunset' error. Tentative quarter: Google announces the
+  exact day two months ahead. Source: https://developers.google.com/admob/f
+ lutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v11.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:Google Mobile Ads SDK (iOS) v11.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (iOS) v11.x.x: deprecated on 2026-02-04. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Tentative quarter: Google announces the exact day two months ahead. Sou
+ rce: https://developers.google.com/admob/ios/deprecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v11.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Google Mobile Ads SDK (iOS) v11.x.x sunset (ads at risk of no fill)
+  - some day this quarter
+DESCRIPTION:Google Mobile Ads SDK (iOS) v11.x.x: sunset on 2027-04-01 or la
+ ter in that quarter. At sunset\, ad requests may return no fill with a 've
+ rsion is sunset' error. Tentative quarter: Google announces the exact day 
+ two months ahead. Source: https://developers.google.com/admob/ios/deprecat
+ ion
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v9.0.0---9.6.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Google Mobile Ads Unity Plugin v9.0.0 - 9.6.0 deprecated
+DESCRIPTION:Google Mobile Ads Unity Plugin v9.0.0 - 9.6.0: deprecated on 20
+ 26-02-17. At sunset\, ad requests may return no fill with a 'version is su
+ nset' error. Tentative quarter: Google announces the exact day two months 
+ ahead. Source: https://developers.google.com/admob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v9.0.0---9.6.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Google Mobile Ads Unity Plugin v9.0.0 - 9.6.0 sunset (ads at risk o
+ f no fill) - some day this quarter
+DESCRIPTION:Google Mobile Ads Unity Plugin v9.0.0 - 9.6.0: sunset on 2027-0
+ 4-01 or later in that quarter. At sunset\, ad requests may return no fill 
+ with a 'version is sunset' error. Tentative quarter: Google announces the 
+ exact day two months ahead. Source: https://developers.google.com/admob/un
+ ity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v0.x.x-alpha-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:GMA Next-Gen SDK (Android) v0.x.x-alpha deprecated
+DESCRIPTION:GMA Next-Gen SDK (Android) v0.x.x-alpha: deprecated on 2026-07-
+ 01. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/next-gen/deprec
+ ation
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v0.x.x-alpha-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:GMA Next-Gen SDK (Android) v0.x.x-alpha sunset (ads at risk of no f
+ ill)
+DESCRIPTION:GMA Next-Gen SDK (Android) v0.x.x-alpha: sunset on 2027-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/next-gen/deprecatio
+ n
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v23.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Google Mobile Ads SDK (Android) v23.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v23.x.x: deprecated on 2026-02-
+ 17. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v23.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Google Mobile Ads SDK (Android) v23.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v23.x.x: sunset on 2027-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v0.x.x-beta-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:GMA Next-Gen SDK (Android) v0.x.x-beta deprecated - some day this q
+ uarter
+DESCRIPTION:GMA Next-Gen SDK (Android) v0.x.x-beta: deprecated on 2027-01-0
+ 1 or later in that quarter. At sunset\, ad requests may return no fill wit
+ h a 'version is sunset' error. Tentative quarter: Google announces the exa
+ ct day two months ahead. Source: https://developers.google.com/admob/andro
+ id/next-gen/deprecation
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v0.x.x-beta-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:GMA Next-Gen SDK (Android) v0.x.x-beta sunset (ads at risk of no fi
+ ll) - some day this quarter
+DESCRIPTION:GMA Next-Gen SDK (Android) v0.x.x-beta: sunset on 2028-04-01 or
+  later in that quarter. At sunset\, ad requests may return no fill with a 
+ 'version is sunset' error. Tentative quarter: Google announces the exact d
+ ay two months ahead. Source: https://developers.google.com/admob/android/n
+ ext-gen/deprecation
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-6.0.0---7.0.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Google Mobile Ads Flutter Plugin 6.0.0 - 7.0.0 deprecated - some da
+ y this quarter
+DESCRIPTION:Google Mobile Ads Flutter Plugin 6.0.0 - 7.0.0: deprecated on 2
+ 027-01-01 or later in that quarter. At sunset\, ad requests may return no 
+ fill with a 'version is sunset' error. Tentative quarter: Google announces
+  the exact day two months ahead. Source: https://developers.google.com/adm
+ ob/flutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-6.0.0---7.0.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Google Mobile Ads Flutter Plugin 6.0.0 - 7.0.0 sunset (ads at risk 
+ of no fill) - some day this quarter
+DESCRIPTION:Google Mobile Ads Flutter Plugin 6.0.0 - 7.0.0: sunset on 2028-
+ 04-01 or later in that quarter. At sunset\, ad requests may return no fill
+  with a 'version is sunset' error. Tentative quarter: Google announces the
+  exact day two months ahead. Source: https://developers.google.com/admob/f
+ lutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v12.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Google Mobile Ads SDK (iOS) v12.x.x deprecated - some day this quar
+ ter
+DESCRIPTION:Google Mobile Ads SDK (iOS) v12.x.x: deprecated on 2027-01-01 o
+ r later in that quarter. At sunset\, ad requests may return no fill with a
+  'version is sunset' error. Tentative quarter: Google announces the exact 
+ day two months ahead. Source: https://developers.google.com/admob/ios/depr
+ ecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v12.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Google Mobile Ads SDK (iOS) v12.x.x sunset (ads at risk of no fill)
+  - some day this quarter
+DESCRIPTION:Google Mobile Ads SDK (iOS) v12.x.x: sunset on 2028-04-01 or la
+ ter in that quarter. At sunset\, ad requests may return no fill with a 've
+ rsion is sunset' error. Tentative quarter: Google announces the exact day 
+ two months ahead. Source: https://developers.google.com/admob/ios/deprecat
+ ion
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v10.0.0---10.7.0-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Google Mobile Ads Unity Plugin v10.0.0 - 10.7.0 deprecated - some d
+ ay this quarter
+DESCRIPTION:Google Mobile Ads Unity Plugin v10.0.0 - 10.7.0: deprecated on 
+ 2027-01-01 or later in that quarter. At sunset\, ad requests may return no
+  fill with a 'version is sunset' error. Tentative quarter: Google announce
+ s the exact day two months ahead. Source: https://developers.google.com/ad
+ mob/unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v10.0.0---10.7.0-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Google Mobile Ads Unity Plugin v10.0.0 - 10.7.0 sunset (ads at risk
+  of no fill) - some day this quarter
+DESCRIPTION:Google Mobile Ads Unity Plugin v10.0.0 - 10.7.0: sunset on 2028
+ -04-01 or later in that quarter. At sunset\, ad requests may return no fil
+ l with a 'version is sunset' error. Tentative quarter: Google announces th
+ e exact day two months ahead. Source: https://developers.google.com/admob/
+ unity/deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v24.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Google Mobile Ads SDK (Android) v24.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v24.x.x: deprecated on 2027-06-
+ 30. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v24.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Google Mobile Ads SDK (Android) v24.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v24.x.x: sunset on 2028-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v25.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Google Mobile Ads SDK (Android) v25.x.x deprecated
+DESCRIPTION:Google Mobile Ads SDK (Android) v25.x.x: deprecated on 2027-06-
+ 30. At sunset\, ad requests may return no fill with a 'version is sunset' 
+ error. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-v25.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Google Mobile Ads SDK (Android) v25.x.x sunset (ads at risk of no f
+ ill)
+DESCRIPTION:Google Mobile Ads SDK (Android) v25.x.x: sunset on 2028-06-30. 
+ At sunset\, ad requests may return no fill with a 'version is sunset' erro
+ r. Source: https://developers.google.com/admob/android/deprecation
+URL:https://developers.google.com/admob/android/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v1.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:GMA Next-Gen SDK (Android) v1.x.x deprecated - some day this quarte
+ r
+DESCRIPTION:GMA Next-Gen SDK (Android) v1.x.x: deprecated on 2028-01-01 or 
+ later in that quarter. At sunset\, ad requests may return no fill with a '
+ version is sunset' error. Tentative quarter: Google announces the exact da
+ y two months ahead. Source: https://developers.google.com/admob/android/ne
+ xt-gen/deprecation
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:android-next-gen-v1.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:GMA Next-Gen SDK (Android) v1.x.x sunset (ads at risk of no fill) -
+  some day this quarter
+DESCRIPTION:GMA Next-Gen SDK (Android) v1.x.x: sunset on 2029-04-01 or late
+ r in that quarter. At sunset\, ad requests may return no fill with a 'vers
+ ion is sunset' error. Tentative quarter: Google announces the exact day tw
+ o months ahead. Source: https://developers.google.com/admob/android/next-g
+ en/deprecation
+URL:https://developers.google.com/admob/android/next-gen/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-8.0.0---9.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Google Mobile Ads Flutter Plugin 8.0.0 - 9.x.x deprecated - some da
+ y this quarter
+DESCRIPTION:Google Mobile Ads Flutter Plugin 8.0.0 - 9.x.x: deprecated on 2
+ 028-01-01 or later in that quarter. At sunset\, ad requests may return no 
+ fill with a 'version is sunset' error. Tentative quarter: Google announces
+  the exact day two months ahead. Source: https://developers.google.com/adm
+ ob/flutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:flutter-8.0.0---9.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Google Mobile Ads Flutter Plugin 8.0.0 - 9.x.x sunset (ads at risk 
+ of no fill) - some day this quarter
+DESCRIPTION:Google Mobile Ads Flutter Plugin 8.0.0 - 9.x.x: sunset on 2029-
+ 04-01 or later in that quarter. At sunset\, ad requests may return no fill
+  with a 'version is sunset' error. Tentative quarter: Google announces the
+  exact day two months ahead. Source: https://developers.google.com/admob/f
+ lutter/deprecation
+URL:https://developers.google.com/admob/flutter/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v13.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Google Mobile Ads SDK (iOS) v13.x.x deprecated - some day this quar
+ ter
+DESCRIPTION:Google Mobile Ads SDK (iOS) v13.x.x: deprecated on 2028-01-01 o
+ r later in that quarter. At sunset\, ad requests may return no fill with a
+  'version is sunset' error. Tentative quarter: Google announces the exact 
+ day two months ahead. Source: https://developers.google.com/admob/ios/depr
+ ecation
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ios-v13.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Google Mobile Ads SDK (iOS) v13.x.x sunset (ads at risk of no fill)
+  - some day this quarter
+DESCRIPTION:Google Mobile Ads SDK (iOS) v13.x.x: sunset on 2029-04-01 or la
+ ter in that quarter. At sunset\, ad requests may return no fill with a 've
+ rsion is sunset' error. Tentative quarter: Google announces the exact day 
+ two months ahead. Source: https://developers.google.com/admob/ios/deprecat
+ ion
+URL:https://developers.google.com/admob/ios/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v11.x.x-deprecated@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Google Mobile Ads Unity Plugin v11.x.x deprecated - some day this q
+ uarter
+DESCRIPTION:Google Mobile Ads Unity Plugin v11.x.x: deprecated on 2028-01-0
+ 1 or later in that quarter. At sunset\, ad requests may return no fill wit
+ h a 'version is sunset' error. Tentative quarter: Google announces the exa
+ ct day two months ahead. Source: https://developers.google.com/admob/unity
+ /deprecation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-v11.x.x-sunset@ads-sdk-sunset
+DTSTAMP:20261130T002642Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Google Mobile Ads Unity Plugin v11.x.x sunset (ads at risk of no fi
+ ll) - some day this quarter
+DESCRIPTION:Google Mobile Ads Unity Plugin v11.x.x: sunset on 2029-04-01 or
+  later in that quarter. At sunset\, ad requests may return no fill with a 
+ 'version is sunset' error. Tentative quarter: Google announces the exact d
+ ay two months ahead. Source: https://developers.google.com/admob/unity/dep
+ recation
+URL:https://developers.google.com/admob/unity/deprecation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
