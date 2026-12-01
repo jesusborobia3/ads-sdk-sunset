@@ -5,6 +5,7 @@ on:
   push:
     paths: ["action.yml", "adsunset/check.py", "adsunset/version.py", "tests/sample_repos/**", ".github/workflows/action-test.yml"]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   samples:
