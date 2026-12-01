@@ -2,9 +2,13 @@ name: Pages
 
 # Rebuild and publish the site from the committed data on every push to main.
 # The weekly workflow reads the vendor pages; this one only redeploys.
+# The daily run redeploys main if the weekly deploy step failed (pushes made
+# with GITHUB_TOKEN don't trigger this workflow).
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "23 8 * * *"
   workflow_dispatch:
 
 permissions:
