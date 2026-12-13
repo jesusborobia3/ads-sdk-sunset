@@ -40,7 +40,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ calendar.ics
           git diff --cached --quiet || git commit -m "Data: weekly update $(date -u +%Y-%m-%d)"
-          git push
+          # Other pushes may land while this job runs: rebase (the fresh data wins) and retry.
+          ok=0
+          for n in 1 2 3; do
+            if git pull --rebase -X theirs -q origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((n * 15))
+          done
+          [ "$ok" = 1 ]
       - name: Build site
         run: python -m adsunset.site .
       - uses: actions/configure-pages@v5
@@ -48,6 +55,14 @@ jobs:
         with:
           path: site
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      # Pages sometimes fails with "Fetching artifact metadata failed"; retry once.
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
       - name: Flag failed sources
         run: |
