@@ -58,6 +58,45 @@ def test_gradle_map_notation_unpinned(findings):
     assert f["state"] == "unpinned" and f["level"] == "notice"
 
 
+def test_buildsrc_constant_points_at_literal(findings):
+    f = pick(findings, "android-buildsrc/app/build.gradle.kts", 2)
+    assert f["version"] == "23.6.0" and f["state"] == "deprecated"
+    assert f["via"] == "android-buildsrc/buildSrc/src/main/kotlin/Versions.kt:2"
+
+
+def test_buildsrc_constants_are_scoped():
+    variables = check.gradle_vars([
+        ("gradle.properties", "ads=19.0.0"),
+        ("buildSrc/src/main/kotlin/Pins.kt", '''
+object Versions {
+    const val ads: String = "23.6.0"
+    const val computed = "24." + "0.0"
+    const val template = "24.${patch}"
+    // const val commented = "25.0.0"
+}
+object Other { const val ads = "24.0.0" }
+'''),
+    ])
+    pins = ["${Versions.ads}", "${Other.ads}", "${Missing.ads}", "${Versions.computed}",
+            "${Versions.commented}", "${Versions.template}", "${rootProject.ext.ads}"]
+    script = "\n".join(f'implementation("group:name:{pin}")' for pin in pins)
+    found = check.parse_gradle("app/build.gradle.kts", script, variables)
+    assert [f["version"] for f in found] == ["23.6.0", "24.0.0", None, None, None, None, "19.0.0"]
+
+
+def test_buildsrc_does_not_guess_between_imports_or_projects():
+    pin = 'object Versions { const val ads = "23.6.0" }'
+    script = 'implementation("group:name:${Versions.ads}")'
+    variables = check.gradle_vars([
+        ("one/buildSrc/src/main/kotlin/a/Versions.kt", "package a\n" + pin),
+        ("one/buildSrc/src/main/kotlin/b/Versions.kt", "package b\n" + pin),
+        ("two/buildSrc/src/main/kotlin/Versions.kt", pin),
+    ])
+    for folder in ("one", "three"):
+        (found,) = check.parse_gradle(f"{folder}/build.gradle.kts", script, variables)
+        assert found["version"] is None and found["via"] is None
+
+
 def test_non_ads_dependencies_ignored(findings):
     assert not [f for f in findings if "appcompat" in f["package"] or "ugui" in f["package"]]
 
@@ -73,6 +112,13 @@ def test_version_catalog_inline_string(findings):
     f = pick(findings, "android-catalog/gradle/libs.versions.toml", 7)
     assert f["package"] == "maven:com.applovin.mediation:ironsource-adapter"
     assert f["level"] == "warning"
+
+
+def test_catalog_bundle_does_not_duplicate_library_pins():
+    text = (SAMPLES / "android-catalog/gradle/libs.versions.toml").read_text("utf-8")
+    text += '\n[bundles]\nads = ["play-services-ads", "applovin-ironsource"]\n'
+    found = check.parse_version_catalog("gradle/libs.versions.toml", text)
+    assert [(f["version"], f["line"]) for f in found] == [("23.6.0", 3), ("8.4.0.0.1", 7)]
 
 
 def test_kts_next_gen_beta_and_very_old_version(findings):
