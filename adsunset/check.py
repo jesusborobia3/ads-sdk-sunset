@@ -4,7 +4,7 @@
 
 Reads the files where the version is actually pinned:
 
-- Android: build.gradle, build.gradle.kts, gradle.properties, gradle/libs.versions.toml
+- Android: build.gradle, build.gradle.kts, gradle.properties, gradle/libs.versions.toml, buildSrc Kotlin constants
 - iOS: Podfile.lock (or Podfile when there is no lock), Package.resolved
 - Flutter: pubspec.lock (or pubspec.yaml when there is no lock)
 - Unity: Packages/manifest.json and the *Dependencies.xml files of the
@@ -61,6 +61,19 @@ GRADLE_MAP = re.compile(
 GRADLE_VAR = re.compile(r"""^\s*(?:ext\.|def\s+|val\s+|var\s+|const\s+val\s+)?(\w+)\s*=\s*['"]([\w.\-+\[\]()]+)['"]""", re.M)
 GRADLE_EXT_MAP = re.compile(r"""^\s*(\w+)\s*[:=]\s*['"](\d[\w.\-+]*)['"]\s*,?\s*$""", re.M)
 PROP = re.compile(r"^\s*([\w.\-]+)\s*[=:]\s*(\S+)\s*$", re.M)
+BUILDSRC = re.compile(r"(?:^|/)buildSrc/src/main/kotlin/.+\.kt$")
+KOTLIN_OBJECT = re.compile(r"^[ \t]*(?:public\s+)?object\s+(\w+)\s*\{([^{}]*)\}", re.M)
+KOTLIN_CONST = re.compile(
+    r'^[ \t]*(?:public\s+)?const\s+val\s+(\w+)\s*(?::\s*String\s*)?=\s*"([\w.\-+]+)"[ \t]*;?[ \t]*$', re.M)
+
+
+def _buildsrc_constants(text):
+    """Only flat objects and string literals. Keep line numbers when skipping comments and raw strings."""
+    text = re.sub(r'//[^\n]*|/\*.*?\*/|""".*?"""|\$\{[^{}\n]*\}',
+                  lambda m: " " + "\n" * m[0].count("\n"), text, flags=re.S)
+    for obj in KOTLIN_OBJECT.finditer(text):
+        for pin in KOTLIN_CONST.finditer(obj[2]):
+            yield f"{obj[1]}.{pin[1]}", pin[2], _line_of(text, obj.start(2) + pin.start(2))
 
 
 def gradle_vars(files):
@@ -75,16 +88,29 @@ def gradle_vars(files):
             for rx in (GRADLE_VAR, GRADLE_EXT_MAP):
                 for m in rx.finditer(text):
                     out.setdefault(m[1], (m[2], rel, _line_of(text, m.start(2))))
+        elif name.endswith(".kt"):
+            source = BUILDSRC.search(rel)
+            if source:
+                root = Path(rel[:source.start()])
+                for key, value, line in _buildsrc_constants(text):
+                    # Two packages can declare the same object name. Don't guess the import.
+                    out[root, key] = None if (root, key) in out else (value, rel, line)
     return out
 
 
-def _resolve(v, variables):
+def _resolve(v, variables, rel):
     """'$x', '${x}', '${rootProject.ext.x}', '${libs.versions.x.get()}' -> value via variables."""
     m = re.fullmatch(r"\$\{?([\w.]+?)(?:\.get\(\))?\}?", v)
     if not m:
         return v, None
-    name = m[1].split(".")[-1]
-    hit = variables.get(name)
+    name = m[1]
+    if "." in name and name[0].isupper():
+        # A missing Versions.ads must not pick up an unrelated ext.ads.
+        if v != "${" + name + "}":
+            return None, None
+        hit = next((variables[root, name] for root in Path(rel).parents if (root, name) in variables), None)
+    else:
+        hit = variables.get(name.split(".")[-1])
     return (hit[0], hit) if hit else (None, None)
 
 
@@ -94,7 +120,7 @@ def parse_gradle(rel, text, variables):
         for m in rx.finditer(text):
             g, a, v = m[1], m[2], m[3]
             line = _line_of(text, m.start())
-            raw, via = _resolve(v, variables)
+            raw, via = _resolve(v, variables, rel)
             out.append({"package": f"maven:{g}:{a}", "raw": v if raw is None else raw,
                         "version": norm_version(raw), "file": rel, "line": line,
                         "via": f"{via[1]}:{via[2]}" if via else None})
@@ -267,6 +293,7 @@ def parse_edm_xml(rel, text):
 
 def _wanted(name, rel):
     return (name.endswith((".gradle", ".gradle.kts")) or name == "gradle.properties"
+            or (name.endswith(".kt") and BUILDSRC.search(rel) is not None)
             or name.endswith(".versions.toml") or name in ("Podfile", "Podfile.lock", "Package.resolved",
                                                            "pubspec.lock", "pubspec.yaml")
             or (name == "manifest.json" and rel.endswith("Packages/manifest.json"))
