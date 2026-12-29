@@ -17,7 +17,7 @@ This repo collects those tables every week into one open calendar:
 
 | Platform | Files |
 |---|---|
-| Android | `build.gradle`, `build.gradle.kts` (with `$variables` from `ext` or `gradle.properties`), `gradle/libs.versions.toml` |
+| Android | `build.gradle`, `build.gradle.kts` (with `$variables` from `ext` or `gradle.properties`, and qualified literal `const val` pins from Kotlin objects in `buildSrc/src/main/kotlin`), `gradle/libs.versions.toml` |
 | iOS | `Podfile.lock` (or `Podfile` when there is no lock), `Package.resolved` |
 | Flutter | `pubspec.lock` (or `pubspec.yaml` when there is no lock) |
 | Unity | `Packages/manifest.json` and the `*Dependencies.xml` files of the External Dependency Manager, which pin the native Android and iOS SDKs |
