@@ -194,6 +194,7 @@ so it goes in the Sunset column; the check action warns on it but does not fail.
 <p class="muted">Not affiliated with Google or Unity. Code MIT, data CC0. Missing an ads SDK?
 <a href="{REPO}/issues">Open an issue</a>. Built {escape(today.isoformat())}.</p>
 <script>{JS}</script>
+<script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
 """
 
